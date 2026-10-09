@@ -109,6 +109,8 @@ function App() {
           }, {
             name: 'Macedonia'
           }, {
+            name: 'Slovenia'
+          }, {
             name: 'Norway'
           }, {
             name: 'Sweden'
@@ -442,6 +444,10 @@ function App() {
             name: 'Lima',
             lat: -12.0265898,
             lon: -77.1529304
+          }, {
+            name: 'Ljubljana',
+            lat: 46.0569,
+            lon: 14.5058
           }],
           name: 'Visited cities',
           tooltip: {
