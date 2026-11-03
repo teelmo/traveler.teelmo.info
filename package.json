@@ -25,5 +25,8 @@
   "dependencies": {
     "@teelmo/web-styles": "^1.0.0",
     "highcharts": "^11.2.0"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
